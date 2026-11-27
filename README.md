@@ -1,27 +1,16 @@
 <div align="center">
 
-<img src="./assets/profile-hud.svg" alt="Aswin CP — Cyber Telemetry HUD Banner" width="100%" />
+<img src="./assets/profile-banner.svg" alt="Aswin CP — Security Researcher & Technical Instructor" width="100%" />
 
 <br/><br/>
 
-# Aswin CP
-### Security Researcher • Red Team Operator • Technical Instructor
-**Offensive & Defensive Security • Zero Trust Architecture • MCP AI Security • Mobile VAPT**
-
-[![Focus: Offensive & Defensive Security](https://img.shields.io/badge/Focus-Red%20%26%20Blue%20Team%20Tradecraft-163832?style=for-the-badge)](#)
-[![Domain: Zero Trust & NAC](https://img.shields.io/badge/Architecture-NIST%20SP%20800--207%20Zero%20Trust-235347?style=for-the-badge)](#)
-[![AI Security: MCP & LLM](https://img.shields.io/badge/AI%20Security-Model%20Context%20Protocol%20(MCP)-0B2B26?style=for-the-badge)](#)
-[![Role: Technical Instructor](https://img.shields.io/badge/Role-Technical%20Instructor-051F20?style=for-the-badge)](#)
-
-<br/>
-
-[🌐 **Explore Interactive Web Portfolio**](https://ghost-1705.github.io/portfolio) • [📧 **Secure Email (Proton)**](mailto:aswin.cp.sec@proton.me) • [💼 **LinkedIn**](https://www.linkedin.com/in/aswin-cp-2493bb1ba)
+[🌐 **Portfolio**](https://ghost-1705.github.io/portfolio) • [📧 **aswin.cp.sec@proton.me**](mailto:aswin.cp.sec@proton.me) • [💼 **LinkedIn**](https://www.linkedin.com/in/aswin-cp-2493bb1ba)
 
 </div>
 
 ---
 
-### 🛡️ Executive Dossier
+### 🛡️ Profile Overview
 
 Security researcher and technical instructor bridging adversary emulation (**Red Teaming**) with enterprise defensive engineering (**Blue Teaming**). Specializing in **Zero Trust Network Access Control (Cisco ISE 3.2 / 802.1X)**, high-throughput **attack surface discovery (VAPT)**, **Model Context Protocol (MCP)** toolchain engineering for autonomous security operations, and hands-on **mobile application reverse engineering**.
 
@@ -56,7 +45,7 @@ Security researcher and technical instructor bridging adversary emulation (**Red
 
 ---
 
-### 🛠️ Technical Arsenal
+### 🛠️ Technical Stack & Tooling
 
 | Category | Technologies & Tools |
 | :--- | :--- |
