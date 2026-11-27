@@ -1,5 +1,9 @@
 <div align="center">
 
+<img src="./assets/profile-hud.svg" alt="Aswin CP — Cyber Telemetry HUD Banner" width="100%" />
+
+<br/><br/>
+
 # Aswin CP
 ### Security Researcher • Red Team Operator • Technical Instructor
 **Offensive & Defensive Security • Zero Trust Architecture • MCP AI Security • Mobile VAPT**
