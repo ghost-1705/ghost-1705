@@ -4,7 +4,7 @@
 
 <br/><br/>
 
-[🌐 **Portfolio**](https://ghost-1705.github.io/portfolio) • [📧 **aswin.cp.sec@proton.me**](mailto:aswin.cp.sec@proton.me) • [💼 **LinkedIn**](https://www.linkedin.com/in/aswin-cp-2493bb1ba)
+[🌐 **Portfolio**](https://aswincp-portfolio.vercel.app) • [📧 **aswin.cp.sec@proton.me**](mailto:aswin.cp.sec@proton.me) • [💼 **LinkedIn**](https://www.linkedin.com/in/aswin-cp-2493bb1ba)
 
 </div>
 
