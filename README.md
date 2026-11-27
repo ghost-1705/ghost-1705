@@ -63,10 +63,25 @@ Security researcher and technical instructor bridging adversary emulation (**Red
 
 ---
 
-### 🏆 Featured Research & Architecture
+### 🏆 Featured Research & Engineering
 
-#### 1. 🔐 [Zero Trust Network Access Control (ZTNA) Reference Architecture](https://github.com/ghost-1705/zero-trust-cisco-ise)
-*Enterprise-grade implementation of NIST SP 800-207 Zero Trust Architecture using Cisco ISE 3.2, 802.1X/EAP-TLS, and Python/Ansible automation.*
+#### 1. 🛡️ [WireBreach Lab — 3D Isometric Cyber Attack & Firewall Defense Simulator](https://github.com/ghost-1705/wirebreachlab)
+*Interactive 3D isometric cyber attack & firewall defense simulator built with React, TypeScript, and Tailwind CSS.*
+
+<p align="left">
+  <a href="https://github.com/ghost-1705/wirebreachlab"><img src="https://img.shields.io/badge/Stack-React%2019%20%7C%20TypeScript-163832?style=flat-square&logo=typescript" alt="TypeScript" /></a>
+  <a href="https://github.com/ghost-1705/wirebreachlab"><img src="https://img.shields.io/badge/Labs-14%20Attack%20%26%20Defense%20Labs-235347?style=flat-square" alt="14 Labs" /></a>
+  <a href="https://github.com/ghost-1705/wirebreachlab"><img src="https://img.shields.io/badge/Features-OSI%20Dissector%20%7C%20Node%20Terminals-0B2B26?style=flat-square" alt="OSI Dissector" /></a>
+  <a href="https://github.com/ghost-1705/wirebreachlab/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-8EB69B.svg?style=flat-square" alt="License" /></a>
+</p>
+
+- **14 Hands-On Cyber Labs**: Covers MitM (ARP/DNS/SSL strip/ICMP/Evil Twin/Spoofing), DoS/DDoS (SYN/HTTP/UDP/ICMP/NTP), Web/Recon (SQLi, Nmap), and a unified 11-node **All-Out Attack vs. Firewall** sandbox.
+- **Live Telemetry & Blue-Team Mitigation**: Interactive 3D hardware topology, per-node simulated terminals (`allattack`, `firewall place`, `firewall apply-rules`), live OSI Layer 2–7 packet inspector, and 13 toggleable defense rules.
+
+---
+
+#### 2. 🔐 [Zero Trust Network Access Control (ZTNA) Reference Architecture](https://github.com/ghost-1705/zero-trust-cisco-ise)
+*Enterprise-grade implementation of NIST SP 800-207 Zero Trust Architecture using Cisco ISE 3.2, 802.1X/EAP-TLS, Wireshark PCAPs, and Python/Ansible automation.*
 
 <p align="left">
   <a href="https://github.com/ghost-1705/zero-trust-cisco-ise"><img src="https://img.shields.io/badge/Cisco%20ISE-3.2-163832?style=flat-square&logo=cisco" alt="Cisco ISE" /></a>
@@ -82,31 +97,22 @@ Security researcher and technical instructor bridging adversary emulation (**Red
 
 ---
 
-#### 2. 🤖 [SecOps-MCP Server — Autonomous Security Operations via LLM](https://github.com/ghost-1705/secops-mcp-server)
-*Enterprise Model Context Protocol (MCP) server connecting LLM agents to offensive and defensive security toolchains with sandboxed privilege isolation.*
+#### 3. 🎨 [Claude × Blender — Single-Prompt 3D Character Creation via MCP](https://github.com/ghost-1705/claude-blender-3d-characters)
+*Turn a single natural-language prompt into a textured, rigged, studio-lit 3D character inside Blender by connecting Claude via the Model Context Protocol (MCP).*
 
 <p align="left">
-  <a href="https://github.com/ghost-1705/secops-mcp-server"><img src="https://img.shields.io/badge/Protocol-Model%20Context%20Protocol%20(MCP)-0B2B26?style=flat-square" alt="MCP" /></a>
-  <a href="https://github.com/ghost-1705/secops-mcp-server"><img src="https://img.shields.io/badge/Transport-JSON--RPC%20over%20stdio%20%26%20SSE-163832?style=flat-square" alt="JSON-RPC" /></a>
-  <a href="https://github.com/ghost-1705/secops-mcp-server"><img src="https://img.shields.io/badge/Security-Zero--Credential%20Sandbox-235347?style=flat-square" alt="Security" /></a>
+  <a href="https://github.com/ghost-1705/claude-blender-3d-characters"><img src="https://img.shields.io/badge/Protocol-Model%20Context%20Protocol%20(MCP)-0B2B26?style=flat-square" alt="MCP" /></a>
+  <a href="https://github.com/ghost-1705/claude-blender-3d-characters"><img src="https://img.shields.io/badge/Blender-3.6%20%7C%204.0%20%7C%204.2%2B-163832?style=flat-square&logo=blender" alt="Blender" /></a>
+  <a href="https://github.com/ghost-1705/claude-blender-3d-characters"><img src="https://img.shields.io/badge/Language-Python-235347?style=flat-square&logo=python" alt="Python" /></a>
 </p>
 
-- **16+ Sandboxed SecOps Tools**: Exposes automated Wazuh EDR querying, VirusTotal & Shodan threat enrichment, and live Nmap scanning.
-- **Autonomous Incident Triage**: Compiles natural-language incident queries into production-ready Sigma detection rules mapped to MITRE ATT&CK.
+- **Visual Self-Correction Loop**: Orchestrates `get_scene_info()`, `execute_blender_code()`, and `get_viewport_screenshot()` over MCP (`uvx mcp-for-blender`) to inspect and refine meshes, PBR materials, rigging, and lighting.
+- **Interactive 3D Prompt Studio**: Includes a zero-dependency web studio (`docs/index.html`) for orbiting sample characters, inspecting wireframe/armature modes, and building ready-to-paste Claude MCP prompts.
 
 ---
 
-#### 3. ⚡ [OmniRecon-Engine — High-Throughput Attack Surface Discovery](https://github.com/ghost-1705/omnirecon-engine)
-*Asynchronous, multi-threaded attack surface exploration platform parsing 50,000 req/sec across DNS, ASN records, and Certificate Transparency.*
-
-<p align="left">
-  <a href="https://github.com/ghost-1705/omnirecon-engine"><img src="https://img.shields.io/badge/Engine-Python%20AsyncIO%20%7C%20MassDNS-0B2B26?style=flat-square" alt="AsyncIO" /></a>
-  <a href="https://github.com/ghost-1705/omnirecon-engine"><img src="https://img.shields.io/badge/Throughput-50%2C000%20req%2Fsec-163832?style=flat-square" alt="Speed" /></a>
-  <a href="https://github.com/ghost-1705/omnirecon-engine"><img src="https://img.shields.io/badge/VAPT-OWASP%20Perimeter%20Audit-235347?style=flat-square" alt="VAPT" /></a>
-</p>
-
-- **Massive Concurrency**: Correlates ASN allocations, subdomains, and live services across large enterprise network blocks in minutes.
-- **Automated VAPT Reporting**: Identifies exposed admin panels, GraphQL introspection endpoints, and expired certificates with structured JSON exports.
+#### 4. ⚙️ [SystemCraft Lab — Interactive System Design & Architecture Studio](https://systemcraft.aswincp.online)
+*Interactive distributed-systems learning lab with drag-and-drop architecture sandboxing, Chaos Mode failure simulation, capacity estimation, and AI critique.*
 
 ---
 
