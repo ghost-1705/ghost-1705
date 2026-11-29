@@ -1,21 +1,4 @@
 <div align="center">
-
-<a href="https://aswincp-portfolio.vercel.app">
-  <img src="./assets/hero-cover.svg" width="100%" alt="Aswin CP (@ghost-1705) — Portfolio Cover: Ethical Hacker + SOC Analyst (L1)" />
-</a>
-
-<br/><br/>
-
-[![Portfolio](https://img.shields.io/badge/LIVE%20PORTFOLIO-aswincp--portfolio.vercel.app-c8101c?style=for-the-badge&logo=vercel&logoColor=ffffff)](https://aswincp-portfolio.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Aswin%20CP-0d0d11?style=for-the-badge&logo=linkedin&logoColor=ffffff)](https://www.linkedin.com/in/aswin-cp-2493bb1ba)
-[![GitHub](https://img.shields.io/badge/GITHUB-%40ghost--1705-0d0d11?style=for-the-badge&logo=github&logoColor=ffffff)](https://github.com/ghost-1705)
-[![Email Proton](https://img.shields.io/badge/EMAIL-aswin.cp.sec%40proton.me-c8101c?style=for-the-badge&logo=protonmail&logoColor=ffffff)](mailto:aswin.cp.sec@proton.me)
-
-</div>
-
----
-
-<div align="center">
   <a href="https://aswincp-portfolio.vercel.app#profile">
     <img src="./assets/about-scrapbook.svg" width="100%" alt="About Me / HI!! — Aswin CP (@ghost-1705), Ethical Hacker and SOC Analyst (L1) based in Kochi, Kerala, India" />
   </a>
@@ -51,6 +34,17 @@ GitHub:   https://github.com/ghost-1705
 ```
 
 </details>
+
+<br/>
+
+<div align="center">
+
+[![Portfolio](https://img.shields.io/badge/LIVE%20PORTFOLIO-aswincp--portfolio.vercel.app-c8101c?style=for-the-badge&logo=vercel&logoColor=ffffff)](https://aswincp-portfolio.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Aswin%20CP-0d0d11?style=for-the-badge&logo=linkedin&logoColor=ffffff)](https://www.linkedin.com/in/aswin-cp-2493bb1ba)
+[![GitHub](https://img.shields.io/badge/GITHUB-%40ghost--1705-0d0d11?style=for-the-badge&logo=github&logoColor=ffffff)](https://github.com/ghost-1705)
+[![Email Proton](https://img.shields.io/badge/EMAIL-aswin.cp.sec%40proton.me-c8101c?style=for-the-badge&logo=protonmail&logoColor=ffffff)](mailto:aswin.cp.sec@proton.me)
+
+</div>
 
 ---
 
