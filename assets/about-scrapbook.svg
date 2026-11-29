@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 485" width="960" height="485" fill="none">
+  <defs>
+    <clipPath id="polaroidPhotoClip">
+      <rect x="-112" y="-138" width="224" height="242"/>
+    </clipPath>
+    <filter id="cardDrop" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#000000" flood-opacity="0.85"/>
+    </filter>
+  </defs>
+
+  <!-- Void Black Frame -->
+  <rect width="960" height="485" rx="14" fill="#060608"/>
+  <rect x="0.75" y="0.75" width="958.5" height="483.5" rx="13.25" stroke="rgba(255,255,255,0.12)" stroke-width="1.5"/>
+
+  <!-- ================= LEFT: POLAROID SCRAPBOOK ================= -->
+  <!-- Top Flame 1 Icon -->
+  <g transform="translate(94, 20)">
+    <path d="M24 3C22 13 9 18 11 32C13 43 22 49 30 46C39 42 41 29 33 18C30 22 26 22 25 15C24 10 26 6 24 3Z" fill="#ffffff"/>
+    <text x="23" y="36" text-anchor="middle" fill="#060608" font-family="'Fira Code', 'JetBrains Mono', 'DejaVu Sans Mono', monospace" font-size="14" font-weight="900">1</text>
+  </g>
+
+  <!-- Scratched ABOUT ME Header -->
+  <g transform="translate(148, 52) rotate(-6)">
+    <text x="0" y="0" fill="#ffffff" font-family="'Arial Black', 'Lato Black', 'Impact', 'Liberation Sans', sans-serif" font-size="25" font-weight="900" letter-spacing="1.2">ABOUT ME</text>
+    <line x1="0" y1="7" x2="152" y2="7" stroke="#ffffff" stroke-width="3"/>
+  </g>
+
+  <!-- Crimson X_X Smiley Doodle -->
+  <g transform="translate(38, 72) rotate(-14)">
+    <path d="M10 12L24 26M24 12L10 26" stroke="#e11d48" stroke-width="4" stroke-linecap="round"/>
+    <path d="M40 8L54 22M54 8L40 22" stroke="#e11d48" stroke-width="4" stroke-linecap="round"/>
+    <path d="M12 40Q34 54 56 30" stroke="#e11d48" stroke-width="4" stroke-linecap="round" fill="none"/>
+  </g>
+
+  <!-- Rotating Circular Curved Text Badge -->
+  <g>
+    <circle cx="72" cy="224" r="18" stroke="#e11d48" stroke-width="4" fill="none"/>
+    <path d="M62 231L80 214M66 214L79 230" stroke="#e11d48" stroke-width="3.6" stroke-linecap="round"/>
+    <g>
+      <text x="72.00" y="185.00" text-anchor="middle" fill="#ffffff" font-family="'Lato', 'Segoe UI', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="8.0" font-weight="800" transform="rotate(0.00 72.00 185.00)">P</text>
+      <text x="79.17" y="185.66" text-anchor="middle" fill="#ffffff" font-family="'Lato', 'Segoe UI', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="8.0" font-weight="800" transform="rotate(10.59 79.17 185.66)">E</text>
+      <text x="86.09" y="187.63" text-anchor="middle" fill="#ffffff" font-family="'Lato', 'Segoe UI', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="8.0" font-weight="800" transform="rotate(21.18 86.09 187.63)">N</text>
+      <text x="92.53" y="190.84" text-anchor="middle" fill="#ffffff" font-family="'Lato', 'Segoe UI', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="8.0" font-weight="800" transform="rotate(31.76 92.53 190.84)">T</text>
+      <text x="98.27" y="195.18" text-anchor="middle" fill="#ffffff" font-family="'Lato', 'Segoe UI', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="8.0" font-weight="800" transform="rotate(42.35 98.27 195.18)">E</text>
+      <text x="103.12" y="200.50" text-anchor="middle" fill="#ffffff" font-family="'Lato', 'Segoe UI', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="8.0" font-weight="800" transform="rotate(52.94 103.12 200.50)">S</text>
+      <text x="106.91" y="206.62" text-anchor="middle" fill="#ffffff" font-family="'Lato', 'Segoe UI', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="8.0" font-weight="800" transform="rotate(63.53 106.91 206.62)">T</text>
+      <text x="109.51" y="213.33" text-anchor="middle" fill="#ffffff" font-family="'Lato', 'Segoe UI', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="8.0" font-weight="800" transform="rotate(74.12 109.51 213.33)">E</text>
+      <text x="110.83" y="220.40" text-anchor="middle" fill="#ffffff" font-family="'Lato', 'Segoe UI', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="8.0" font-weight="800" transform="rotate(84.71 110.83 220.40)">R</text>
+      <text x="110.83" y="227.60" text-anchor="middle" fill="#ffffff" font-family="'Lato', 'Segoe UI', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="8.0" font-weight="800" transform="rotate(95.29 110.83 227.60)"> </text>
+      <text x="109.51" y="234.67" text-anchor="middle" fill="#ffffff" font-family="'Lato', 'Segoe UI', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="8.0" font-weight="800" transform="rotate(105.88 109.51 234.67)">·</text>
+      <text x="106.91" y="241.38" text-anchor="middle" fill="#ffffff" font-family="'Lato', 'Segoe UI', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="8.0" font-weight="800" transform="rotate(116.47 106.91 241.38)"> </text>
+      <text x="103.12" y="247.50" text-anchor="middle" fill="#ffffff" font-family="'Lato', 'Segoe UI', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="8.0" font-weight="800" transform="rotate(127.06 103.12 247.50)">S</text>
+      <text x="98.27" y="252.82" text-anchor="middle" fill="#ffffff" font-family="'Lato', 'Segoe UI', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="8.0" font-weight="800" transform="rotate(137.65 98.27 252.82)">O</text>
+      <text x="92.53" y="257.16" text-anchor="middle" fill="#ffffff" font-family="'Lato', 'Segoe UI', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="8.0" font-weight="800" transform="rotate(148.24 92.53 257.16)">C</text>
+      <text x="86.09" y="260.37" text-anchor="middle" fill="#ffffff" font-family="'Lato', 'Segoe UI', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="8.0" font-weight="800" transform="rotate(158.82 86.09 260.37)"> </text>
+      <text x="79.17" y="262.34" text-anchor="middle" fill="#ffffff" font-family="'Lato', 'Segoe UI', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="8.0" font-weight="800" transform="rotate(169.41 79.17 262.34)">L</text>
+      <text x="72.00" y="263.00" text-anchor="middle" fill="#ffffff" font-family="'Lato', 'Segoe UI', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="8.0" font-weight="800" transform="rotate(180.00 72.00 263.00)">1</text>
+      <text x="64.83" y="262.34" text-anchor="middle" fill="#ffffff" font-family="'Lato', 'Segoe UI', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="8.0" font-weight="800" transform="rotate(190.59 64.83 262.34)"> </text>
+      <text x="57.91" y="260.37" text-anchor="middle" fill="#ffffff" font-family="'Lato', 'Segoe UI', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="8.0" font-weight="800" transform="rotate(201.18 57.91 260.37)">·</text>
+      <text x="51.47" y="257.16" text-anchor="middle" fill="#ffffff" font-family="'Lato', 'Segoe UI', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="8.0" font-weight="800" transform="rotate(211.76 51.47 257.16)"> </text>
+      <text x="45.73" y="252.82" text-anchor="middle" fill="#ffffff" font-family="'Lato', 'Segoe UI', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="8.0" font-weight="800" transform="rotate(222.35 45.73 252.82)">R</text>
+      <text x="40.88" y="247.50" text-anchor="middle" fill="#ffffff" font-family="'Lato', 'Segoe UI', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="8.0" font-weight="800" transform="rotate(232.94 40.88 247.50)">E</text>
+      <text x="37.09" y="241.38" text-anchor="middle" fill="#ffffff" font-family="'Lato', 'Segoe UI', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="8.0" font-weight="800" transform="rotate(243.53 37.09 241.38)">S</text>
+      <text x="34.49" y="234.67" text-anchor="middle" fill="#ffffff" font-family="'Lato', 'Segoe UI', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="8.0" font-weight="800" transform="rotate(254.12 34.49 234.67)">E</text>
+      <text x="33.17" y="227.60" text-anchor="middle" fill="#ffffff" font-family="'Lato', 'Segoe UI', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="8.0" font-weight="800" transform="rotate(264.71 33.17 227.60)">A</text>
+      <text x="33.17" y="220.40" text-anchor="middle" fill="#ffffff" font-family="'Lato', 'Segoe UI', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="8.0" font-weight="800" transform="rotate(275.29 33.17 220.40)">R</text>
+      <text x="34.49" y="213.33" text-anchor="middle" fill="#ffffff" font-family="'Lato', 'Segoe UI', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="8.0" font-weight="800" transform="rotate(285.88 34.49 213.33)">C</text>
+      <text x="37.09" y="206.62" text-anchor="middle" fill="#ffffff" font-family="'Lato', 'Segoe UI', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="8.0" font-weight="800" transform="rotate(296.47 37.09 206.62)">H</text>
+      <text x="40.88" y="200.50" text-anchor="middle" fill="#ffffff" font-family="'Lato', 'Segoe UI', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="8.0" font-weight="800" transform="rotate(307.06 40.88 200.50)">E</text>
+      <text x="45.73" y="195.18" text-anchor="middle" fill="#ffffff" font-family="'Lato', 'Segoe UI', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="8.0" font-weight="800" transform="rotate(317.65 45.73 195.18)">R</text>
+      <text x="51.47" y="190.84" text-anchor="middle" fill="#ffffff" font-family="'Lato', 'Segoe UI', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="8.0" font-weight="800" transform="rotate(328.24 51.47 190.84)"> </text>
+      <text x="57.91" y="187.63" text-anchor="middle" fill="#ffffff" font-family="'Lato', 'Segoe UI', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="8.0" font-weight="800" transform="rotate(338.82 57.91 187.63)">·</text>
+      <text x="64.83" y="185.66" text-anchor="middle" fill="#ffffff" font-family="'Lato', 'Segoe UI', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="8.0" font-weight="800" transform="rotate(349.41 64.83 185.66)"> </text>
+      <animateTransform attributeName="transform" type="rotate" from="0 72 224" to="360 72 224" dur="28s" repeatCount="indefinite"/>
+    </g>
+  </g>
+
+  <!-- Crimson Organic Flame Wave Behind Polaroid Right -->
+  <path d="M294 420C330 444 422 434 436 362C446 308 388 284 392 328C395 360 358 370 360 324C362 276 330 254 310 280"
+        stroke="#e11d48" stroke-width="5.2" stroke-linecap="round" fill="none"/>
+
+  <!-- Tilted Paper Polaroid Card -->
+  <g transform="translate(274, 248) rotate(-4.5)" filter="url(#cardDrop)">
+    <rect x="-126" y="-152" width="252" height="304" fill="#eceae4"/>
+    <rect x="-112" y="-138" width="224" height="242" fill="#141418"/>
+
+    <!-- Embedded High-Contrast Grayscale Portrait -->
+    <image href="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAUDBAQEAwUEBAQFBQUGBwwIBwcHBw8LCwkMEQ8SEhEPERETFhwXExQaFRERGCEYGh0dHx8fExciJCIeJBweHx7/wAALCAGIAWgBAREA/8QAHQABAAEFAQEBAAAAAAAAAAAAAAECAwQFBgcICf/EAEIQAAEDAwIEBAMGAwUIAgMAAAEAAgMEBRESIQYxQVEHE2FxIoGRCBQjMqGxQlLBFTNDYtEWJGNygpKi4UTxc5Pw/9oACAEBAAA/APstEREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREVirrKalaXTzNbjpnf6LS1fFEDDiniLvV2y1kvFVUXHBY30DVbbxTVB2fMz6FoWbS8XAkCaJp9QcLe0F1o6wARyhrz/C7YrOREREREREREREREREREREREREUSPbGwve4NaNySdgubvPEIbqipDgdZOp9lytZVySOJLs56krCdMckZWPI/UeatPlAPNWzM/V8LtvVZlHWvY4YcQfddXY+JpYy2OoPmx8tzuPmuxpamGqiEsEge09uiuoiIiIiIiIiIiIiIiIiIiIiKzWVMNJTunnfpY36n0C428XeWrc50hLIh/dxA8vU9ytBPPnJLsLClnB5lWHzAA9FQJCRzVuR7cnZWJJgOuFAnwNismmqjtg+66Ph6+S0Uwc12R/E0nYhei22tgr6cTQu9HNPNp7FZKIiIiIiIiIiIiIiIiIiIiKmWRkUTpZHBrGjLiegXnd7u8t1rw8OLadhPlt/qfVayunJOkfotfJJ8J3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" x="-112" y="-138" width="224" height="242" preserveAspectRatio="xMidYMin slice" clip-path="url(#polaroidPhotoClip)"/>
+
+    <!-- Polaroid Chin -->
+    <text x="-112" y="132" fill="#111114" font-family="'Arial Black', 'Lato Black', 'Impact', 'Liberation Sans', sans-serif" font-size="13.5" font-weight="900">CEH · CICSA</text>
+    <line x1="-112" y1="136" x2="-15" y2="136" stroke="#111114" stroke-width="2"/>
+    <text x="112" y="124" text-anchor="end" fill="#111114" font-family="'Fira Code', 'JetBrains Mono', 'DejaVu Sans Mono', monospace" font-size="10" font-weight="700">LOCATION:</text>
+    <text x="112" y="137" text-anchor="end" fill="#111114" font-family="'Fira Code', 'JetBrains Mono', 'DejaVu Sans Mono', monospace" font-size="10.5" font-weight="800">KOCHI-IN</text>
+
+    <!-- Overlapping Cyber Emblem Sketch Top-Right -->
+    <g transform="translate(84, -182)">
+      <path d="M12 10L68 66M68 10L12 66" stroke="#ffffff" stroke-width="5.5" stroke-linecap="round"/>
+      <circle cx="40" cy="38" r="23" fill="#060608" stroke="#ffffff" stroke-width="3.5"/>
+      <path d="M27 32L36 38M36 32L27 38M44 32L53 38M53 32L44 38" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round"/>
+      <path d="M31 50Q40 45 49 50" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+    </g>
+
+    <!-- Overlapping 12-Point Black Starburst -->
+    <polygon transform="translate(86, -12) scale(0.74)"
+             points="50,2 59,32 86,14 70,40 98,50 70,60 86,86 59,68 50,98 41,68 14,86 30,60 2,50 30,40 14,14 41,32"
+             fill="#060608"/>
+  </g>
+
+  <!-- ================= RIGHT: HI!! & STAGGERED BIO ================= -->
+  <text x="476" y="96" fill="#ffffff" font-family="'Arial Black', 'Lato Black', 'Impact', 'Liberation Sans', sans-serif" font-size="56" font-weight="900" letter-spacing="-1">HI!!</text>
+
+  <text x="476" y="134" fill="rgba(248,248,250,0.9)" font-family="'Lato', 'Segoe UI', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="14.5" font-weight="400">
+    My name is <tspan font-weight="700" fill="#ffffff">Aswin CP</tspan> (<tspan font-weight="700" fill="#ffffff">@ghost-1705</tspan>), I'm an Ethical Hacker
+  </text>
+  <text x="476" y="156" fill="rgba(248,248,250,0.9)" font-family="'Lato', 'Segoe UI', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="14.5" font-weight="400">
+    &amp; SOC Analyst (L1) based in Kochi, Kerala, India.
+  </text>
+
+  <!-- Staggered Paragraph 1 -->
+  <text x="508" y="206" fill="rgba(248,248,250,0.84)" font-family="'Lato', 'Segoe UI', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="13.8">
+    <tspan font-family="Georgia, 'Liberation Serif', 'DejaVu Serif', serif" font-size="22" font-weight="700" fill="#ffffff">Ever since</tspan><tspan dx="8">stepping into cybersecurity, I've focused on</tspan>
+  </text>
+  <text x="508" y="228" fill="rgba(248,248,250,0.84)" font-family="'Lato', 'Segoe UI', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="13.8">
+    web and network penetration testing, vulnerability assessment,
+  </text>
+  <text x="508" y="250" fill="rgba(248,248,250,0.84)" font-family="'Lato', 'Segoe UI', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="13.8">
+    and delivering findings with clear, developer-ready steps.
+  </text>
+
+  <!-- Staggered Paragraph 2 + Block L -->
+  <text x="540" y="302" fill="rgba(248,248,250,0.84)" font-family="'Lato', 'Segoe UI', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="13.8">
+    <tspan font-family="Georgia, 'Liberation Serif', 'DejaVu Serif', serif" font-size="22" font-weight="700" fill="#ffffff">I work to</tspan><tspan dx="8">monitor security events, triage alerts,</tspan>
+  </text>
+  <text x="540" y="324" fill="rgba(248,248,250,0.84)" font-family="'Lato', 'Segoe UI', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="13.8">
+    analyze logs, and investigate incidents with SIEM &amp;
+  </text>
+  <text x="540" y="346" fill="rgba(248,248,250,0.84)" font-family="'Lato', 'Segoe UI', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="13.8">
+    Wireshark—while building labs &amp; AI security tooling.
+  </text>
+
+  <text x="908" y="346" text-anchor="middle" fill="#ffffff" font-family="'Arial Black', 'Lato Black', 'Impact', 'Liberation Sans', sans-serif" font-size="48" font-weight="900">L</text>
+
+  <!-- Editorial Pill Indicators -->
+  <rect x="540" y="376" width="166" height="32" rx="4" fill="#c8101c"/>
+  <text x="623" y="396" text-anchor="middle" fill="#ffffff" font-family="'Fira Code', 'JetBrains Mono', 'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="700">&gt;_ Terminal Below ↓</text>
+
+  <rect x="718" y="376" width="96" height="32" rx="4" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.28)" stroke-width="1"/>
+  <text x="766" y="396" text-anchor="middle" fill="#ffffff" font-family="'Fira Code', 'JetBrains Mono', 'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="600">Archive ↓</text>
+
+  <!-- Bottom Center Monogram Emblem -->
+  <g transform="translate(414, 436)">
+    <path d="M2 22L10 3L14 12L18 3L26 22H20L18 16L14 22L10 16L8 22H2Z" fill="#ffffff"/>
+    <text x="36" y="12" fill="#ffffff" font-family="'Arial Black', 'Lato Black', 'Impact', 'Liberation Sans', sans-serif" font-size="12" font-weight="900" letter-spacing="0.8">ASWIN</text>
+    <text x="36" y="23" fill="#9a9aa6" font-family="'Fira Code', 'JetBrains Mono', 'DejaVu Sans Mono', monospace" font-size="8.5" letter-spacing="0.6">CP // GHOST-1705</text>
+  </g>
+</svg>

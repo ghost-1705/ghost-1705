@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" width="960" height="280" fill="none">
+  <defs>
+    <radialGradient id="crimsonGlow" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="rgba(200,16,28,0.24)"/>
+      <stop offset="70%" stop-color="rgba(6,6,8,0.95)"/>
+      <stop offset="100%" stop-color="#060608"/>
+    </radialGradient>
+    <linearGradient id="connectGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#b80c16" stop-opacity="0.5"/>
+      <stop offset="55%" stop-color="#990810" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#360205" stop-opacity="0.1"/>
+    </linearGradient>
+    <filter id="textShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000000" flood-opacity="0.85"/>
+    </filter>
+  </defs>
+
+  <rect width="960" height="280" rx="14" fill="#060608"/>
+  <rect width="960" height="280" rx="14" fill="url(#crimsonGlow)"/>
+  <rect x="0.75" y="0.75" width="958.5" height="278.5" rx="13.25" stroke="rgba(200,16,28,0.4)" stroke-width="1.5"/>
+
+  <!-- Giant Backdrop Word -->
+  <text x="480" y="206" text-anchor="middle" fill="url(#connectGrad)" font-family="'Arial Black', 'Lato Black', 'Impact', 'Liberation Sans', sans-serif" font-size="168" font-weight="900" letter-spacing="4">CONNECT</text>
+
+  <!-- Script Flourish -->
+  <g transform="translate(480, 92) rotate(-4)" filter="url(#textShadow)">
+    <text x="0" y="0" text-anchor="middle" fill="rgba(255,255,255,0.92)" font-family="'Brush Script MT', 'DejaVu Serif', Georgia, cursive" font-size="48" font-style="italic">Let's Talk</text>
+  </g>
+
+  <!-- Headline -->
+  <text x="480" y="170" text-anchor="middle" fill="#ffffff" font-family="'Arial Black', 'Lato Black', 'Impact', 'Liberation Sans', sans-serif" font-size="72" font-weight="900" letter-spacing="2" filter="url(#textShadow)">THANK YOU</text>
+
+  <!-- Subhead & Location -->
+  <text x="480" y="206" text-anchor="middle" fill="#e11d2a" font-family="'Fira Code', 'JetBrains Mono', 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="700" letter-spacing="2.2">OPEN TO ETHICAL HACKER &amp; SOC ANALYST (L1) ROLES</text>
+  <text x="480" y="236" text-anchor="middle" fill="#9a9aa6" font-family="'Lato', 'Segoe UI', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="13.5">
+    Based in <tspan fill="#f8f8fa" font-weight="700">Kochi, Kerala, India</tspan> — available for on-site, hybrid, and remote teams.
+  </text>
+</svg>

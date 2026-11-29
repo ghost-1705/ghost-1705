@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 548" width="960" height="548" fill="none">
+  <!-- White Paper Sheet -->
+  <rect width="960" height="548" rx="14" fill="#ffffff"/>
+
+  <!-- Top Torn-Black Paper Edge -->
+  <path d="M0,0 L960,0 L960,18 L900,36 L840,12 L780,38 L720,14 L660,34 L600,10 L540,36 L480,16 L420,38 L360,12 L300,36 L240,14 L180,38 L120,12 L60,34 L0,16 Z" fill="#060608"/>
+
+  <!-- Header -->
+  <text x="480" y="84" text-anchor="middle" fill="#0b0b0e" font-family="'Arial Black', 'Lato Black', 'Impact', 'Liberation Sans', sans-serif" font-size="38" font-weight="900" letter-spacing="-0.8">CERTIFICATIONS.</text>
+
+  <g transform="translate(480, 118)">
+    <rect x="-258" y="-20" width="44" height="22" fill="#0b0b0e"/>
+    <text x="-4" y="-1" text-anchor="middle" fill="#0b0b0e" font-family="'Arial Black', 'Lato Black', 'Impact', 'Liberation Sans', sans-serif" font-size="24" font-weight="900">VERIFIED CREDENTIALS</text>
+    <rect x="200" y="-20" width="44" height="22" fill="#0b0b0e"/>
+    <text x="256" y="-1" fill="#0b0b0e" font-family="'Fira Code', 'JetBrains Mono', 'DejaVu Sans Mono', monospace" font-size="22" font-weight="900">||</text>
+  </g>
+
+  <!-- Row 1 Left: Dashed Pill (CEH v12) -->
+  <rect x="44" y="148" width="424" height="80" rx="40" fill="#ffffff" stroke="#0b0b0e" stroke-width="2.2" stroke-dasharray="7 5"/>
+  <text x="72" y="180" fill="#0b0b0e" font-family="'Arial Black', 'Lato Black', 'Impact', 'Liberation Sans', sans-serif" font-size="12.5" font-weight="900">CERTIFIED ETHICAL HACKER (CEH V12)</text>
+  <rect x="72" y="192" width="322" height="21" rx="10.5" fill="#0b0b0e"/>
+  <text x="233" y="206" text-anchor="middle" fill="#ffffff" font-family="'Fira Code', 'JetBrains Mono', 'DejaVu Sans Mono', monospace" font-size="9" font-weight="700">EC-COUNCIL · JAN 2025 – FEB 2026 · ID: ECC8745160392</text>
+  
+  <g transform="translate(282, 224)">
+    <rect x="0" y="0" width="60" height="18" rx="9" fill="#ffffff"/>
+    <path d="M6 2L16 9L11 10.5L13.5 15.5L11 16.5L8.5 11.5L4.5 14.5Z" fill="#ffffff" stroke="#0b0b0e" stroke-width="1.6"/>
+    <text x="19" y="13" fill="#0b0b0e" font-family="'Fira Code', 'JetBrains Mono', 'DejaVu Sans Mono', monospace" font-size="8.8" font-weight="800">*click*</text>
+  </g>
+
+  <!-- Row 1 Right: Solid Black Pill (ADCD v3) -->
+  <rect x="492" y="148" width="424" height="80" rx="40" fill="#0b0b0e" stroke="#0b0b0e" stroke-width="2.2"/>
+  <text x="520" y="179" fill="#ffffff" font-family="'Arial Black', 'Lato Black', 'Impact', 'Liberation Sans', sans-serif" font-size="11.6" font-weight="900">ADVANCED DIPLOMA IN CYBER DEFENSE (ADCD V3)</text>
+  <rect x="520" y="192" width="332" height="21" rx="10.5" fill="#ffffff"/>
+  <text x="686" y="206" text-anchor="middle" fill="#0b0b0e" font-family="'Fira Code', 'JetBrains Mono', 'DejaVu Sans Mono', monospace" font-size="8.8" font-weight="800">REDTEAM HACKER ACADEMY · DEC 2024 · ID: RTXSTU18967</text>
+  
+  <g transform="translate(800, 224)">
+    <rect x="0" y="0" width="60" height="18" rx="9" fill="#ffffff"/>
+    <path d="M6 2L16 9L11 10.5L13.5 15.5L11 16.5L8.5 11.5L4.5 14.5Z" fill="#ffffff" stroke="#0b0b0e" stroke-width="1.6"/>
+    <text x="19" y="13" fill="#0b0b0e" font-family="'Fira Code', 'JetBrains Mono', 'DejaVu Sans Mono', monospace" font-size="8.8" font-weight="800">*click*</text>
+  </g>
+
+  <!-- Row 2 Left: Solid Black Pill (BBH) -->
+  <rect x="44" y="258" width="424" height="80" rx="40" fill="#0b0b0e" stroke="#0b0b0e" stroke-width="2.2"/>
+  <text x="72" y="290" fill="#ffffff" font-family="'Arial Black', 'Lato Black', 'Impact', 'Liberation Sans', sans-serif" font-size="12.5" font-weight="900">CERTIFIED BUG BOUNTY HUNTER (BBH)</text>
+  <rect x="72" y="302" width="332" height="21" rx="10.5" fill="#ffffff"/>
+  <text x="238" y="316" text-anchor="middle" fill="#0b0b0e" font-family="'Fira Code', 'JetBrains Mono', 'DejaVu Sans Mono', monospace" font-size="8.8" font-weight="800">REDTEAM HACKER ACADEMY · NOV 2024 · ID: RTXSTU18967</text>
+  
+  <g transform="translate(356, 334)">
+    <rect x="0" y="0" width="60" height="18" rx="9" fill="#ffffff"/>
+    <path d="M6 2L16 9L11 10.5L13.5 15.5L11 16.5L8.5 11.5L4.5 14.5Z" fill="#ffffff" stroke="#0b0b0e" stroke-width="1.6"/>
+    <text x="19" y="13" fill="#0b0b0e" font-family="'Fira Code', 'JetBrains Mono', 'DejaVu Sans Mono', monospace" font-size="8.8" font-weight="800">*click*</text>
+  </g>
+
+  <!-- Row 2 Right: Dashed Pill (CPT v3) -->
+  <rect x="492" y="258" width="424" height="80" rx="40" fill="#ffffff" stroke="#0b0b0e" stroke-width="2.2" stroke-dasharray="7 5"/>
+  <text x="520" y="290" fill="#0b0b0e" font-family="'Arial Black', 'Lato Black', 'Impact', 'Liberation Sans', sans-serif" font-size="12.5" font-weight="900">CERTIFIED PENETRATION TESTER (CPT V3)</text>
+  <rect x="520" y="302" width="332" height="21" rx="10.5" fill="#0b0b0e"/>
+  <text x="686" y="316" text-anchor="middle" fill="#ffffff" font-family="'Fira Code', 'JetBrains Mono', 'DejaVu Sans Mono', monospace" font-size="8.8" font-weight="700">REDTEAM HACKER ACADEMY · NOV 2024 · ID: RTXSTU18967</text>
+  
+  <g transform="translate(730, 334)">
+    <rect x="0" y="0" width="60" height="18" rx="9" fill="#ffffff"/>
+    <path d="M6 2L16 9L11 10.5L13.5 15.5L11 16.5L8.5 11.5L4.5 14.5Z" fill="#ffffff" stroke="#0b0b0e" stroke-width="1.6"/>
+    <text x="19" y="13" fill="#0b0b0e" font-family="'Fira Code', 'JetBrains Mono', 'DejaVu Sans Mono', monospace" font-size="8.8" font-weight="800">*click*</text>
+  </g>
+
+  <!-- Row 3 Center: Wide Dashed Pill (CICSA) -->
+  <rect x="150" y="368" width="660" height="78" rx="39" fill="#ffffff" stroke="#0b0b0e" stroke-width="2.2" stroke-dasharray="7 5"/>
+  <text x="480" y="399" text-anchor="middle" fill="#0b0b0e" font-family="'Arial Black', 'Lato Black', 'Impact', 'Liberation Sans', sans-serif" font-size="12.8" font-weight="900">CERTIFIED IT INFRASTRUCTURE &amp; CYBER SOC ANALYST (CICSA)</text>
+  <rect x="298" y="412" width="364" height="21" rx="10.5" fill="#0b0b0e"/>
+  <text x="480" y="426" text-anchor="middle" fill="#ffffff" font-family="'Fira Code', 'JetBrains Mono', 'DejaVu Sans Mono', monospace" font-size="9" font-weight="700">REDTEAM HACKER ACADEMY · NOV 2023 · ID: RTXSTU18967</text>
+  
+  <g transform="translate(542, 442)">
+    <rect x="0" y="0" width="60" height="18" rx="9" fill="#ffffff"/>
+    <path d="M6 2L16 9L11 10.5L13.5 15.5L11 16.5L8.5 11.5L4.5 14.5Z" fill="#ffffff" stroke="#0b0b0e" stroke-width="1.6"/>
+    <text x="19" y="13" fill="#0b0b0e" font-family="'Fira Code', 'JetBrains Mono', 'DejaVu Sans Mono', monospace" font-size="8.8" font-weight="800">*click*</text>
+  </g>
+
+  <!-- Center Minimalist Verification Emblem -->
+  <g transform="translate(442, 458) scale(0.76)">
+    <rect x="6" y="6" width="84" height="60" rx="8" stroke="#0b0b0e" stroke-width="3.2" fill="none"/>
+    <circle cx="15" cy="14" r="2" fill="#0b0b0e"/>
+    <circle cx="21" cy="14" r="2" fill="#0b0b0e"/>
+    <circle cx="27" cy="14" r="2" fill="#0b0b0e"/>
+    <circle cx="48" cy="34" r="16" stroke="#0b0b0e" stroke-width="2.8" fill="none"/>
+    <polygon points="44,27 56,34 44,41" stroke="#0b0b0e" stroke-width="2.8" fill="none" stroke-linejoin="round"/>
+    <line x1="16" y1="56" x2="80" y2="56" stroke="#0b0b0e" stroke-width="2.8" stroke-linecap="round"/>
+    <line x1="34" y1="52" x2="34" y2="60" stroke="#0b0b0e" stroke-width="2.8" stroke-linecap="round"/>
+  </g>
+
+  <!-- Bottom Torn-Black Paper Edge -->
+  <path d="M0,522 L56,508 L116,530 L176,506 L240,526 L302,508 L364,532 L428,506 L490,526 L554,508 L618,532 L680,508 L744,528 L806,506 L870,526 L960,510 L960,548 L0,548 Z" fill="#060608"/>
+</svg>
