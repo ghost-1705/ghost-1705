@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 472 96" width="472" height="96" fill="none">
+  <defs>
+    <linearGradient id="cg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#14141b"/>
+      <stop offset="100%" stop-color="#0b0b10"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e11d2e"/>
+      <stop offset="100%" stop-color="#e11d2e" stop-opacity="0.25"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', ui-monospace, monospace; }
+    .sans { font-family: 'Inter', 'Segoe UI', -apple-system, 'Liberation Sans', sans-serif; }
+  </style>
+
+  <rect width="472" height="96" rx="10" fill="url(#cg)"/>
+  <rect x="0.75" y="0.75" width="470.5" height="94.5" rx="9.25" stroke="rgba(255,255,255,0.09)" stroke-width="1.1"/>
+  <!-- Left accent rail -->
+  <rect x="0.75" y="16" width="3" height="64" rx="1.5" fill="url(#edge)"/>
+
+  <!-- Top row: OP code + badge -->
+  <text x="20" y="26" class="mono" fill="#ff3b4d" font-size="9.5" font-weight="700" letter-spacing="1.2">OP-01 // SIMULATOR</text>
+  <rect x="372" y="13" width="82" height="19" rx="9.5" fill="#1b1115" stroke="rgba(225,29,46,0.38)" stroke-width="0.9"/>
+  <text x="413" y="26" text-anchor="middle" class="mono" fill="#fecdd3" font-size="8.6" font-weight="700" letter-spacing="0.7">FEATURED</text>
+
+  <!-- Title + arrow -->
+  <text x="20" y="51" class="sans" fill="#ffffff" font-size="16" font-weight="700">wirebreachlab</text>
+  <text x="452" y="51" text-anchor="end" class="mono" fill="#71717a" font-size="14" font-weight="700">↗</text>
+
+  <!-- Desc + lang -->
+  <text x="20" y="74" class="sans" fill="#a1a1aa" font-size="11.6">3D cyber attack &amp; firewall simulator · 14 live labs</text>
+  <circle cx="385" cy="70.5" r="3" fill="#e11d2e"/>
+  <text x="394" y="74" class="mono" fill="#d4d4d8" font-size="9.5" font-weight="600">TypeScript</text>
+</svg>
