@@ -17,7 +17,7 @@
   <a href="https://github.com/ghost-1705/workflow-guard"><img src="./assets/op-02-workflow-guard.svg" width="49.2%" alt="OP-02: workflow-guard — GitHub Actions static security scanner" /></a>
   <br/>
   <a href="https://github.com/ghost-1705/zero-trust-cisco-ise"><img src="./assets/op-03-ztna.svg" width="49.2%" alt="OP-03: zero-trust-cisco-ise — 802.1X/EAP-TLS ZTNA lab" /></a>
-  <a href="https://github.com/ghost-1705/Fail2Install"><img src="./assets/op-04-fail2install.svg" width="49.2%" alt="OP-04: Fail2Install — Automated Fail2Ban intrusion defense" /></a>
+  <a href="https://github.com/ghost-1705/Fail2Install"><img src="./assets/op-04-fail2install.svg" width="49.2%" alt="OP-04: Fail2Install — Drupal installer bypass CVE research and hardening" /></a>
 </p>
 
 <details>
