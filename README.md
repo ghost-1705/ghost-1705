@@ -1,11 +1,11 @@
 <div align="center">
-  <a href="https://aswincp-portfolio.vercel.app">
+  <a href="https://portfolio.aswincp.online">
     <img src="./assets/hud-command-center.svg" width="100%" alt="Aswin CP (@ghost-1705) — Cybersecurity Command Center HUD · Ethical Hacker & SOC Analyst (L1)" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://aswincp-portfolio.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-LIVE_SITE-e11d2e?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>&nbsp;
+  <a href="https://portfolio.aswincp.online"><img src="https://img.shields.io/badge/PORTFOLIO-LIVE_SITE-e11d2e?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>&nbsp;
   <a href="https://www.linkedin.com/in/aswin-cp-2493bb1ba"><img src="https://img.shields.io/badge/LINKEDIN-ASWIN_CP-14141b?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;
   <a href="https://github.com/ghost-1705?tab=repositories"><img src="https://img.shields.io/badge/REPOS-6_PUBLIC-14141b?style=flat-square&logo=github&logoColor=white" alt="Repositories" /></a>&nbsp;
   <a href="mailto:aswin.cp.sec@proton.me"><img src="https://img.shields.io/badge/PROTON-ENCRYPTED_EMAIL-e11d2e?style=flat-square&logo=protonmail&logoColor=white" alt="Email Proton" /></a>&nbsp;
@@ -35,7 +35,7 @@ LOCATION : Kochi, Kerala, India (Open to On-site · Hybrid · Remote)
 CERTS    : CEH v12 — EC-Council (ID: ECC8745160392)
            ADCD v3 · BBH · CPT v3 · CICSA — RedTeam Hacker Academy (ID: RTXSTU18967)
 
-CONTACT  : https://aswincp-portfolio.vercel.app
+CONTACT  : https://portfolio.aswincp.online
            https://www.linkedin.com/in/aswin-cp-2493bb1ba
            aswin.cp.sec@proton.me | aswincp1705@gmail.com
 ```
