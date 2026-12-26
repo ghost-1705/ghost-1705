@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://aswincp-portfolio.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-LIVE_SITE-e11d2e?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>&nbsp;
   <a href="https://www.linkedin.com/in/aswin-cp-2493bb1ba"><img src="https://img.shields.io/badge/LINKEDIN-ASWIN_CP-14141b?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;
-  <a href="https://github.com/ghost-1705?tab=repositories"><img src="https://img.shields.io/badge/REPOS-7_PUBLIC-14141b?style=flat-square&logo=github&logoColor=white" alt="Repositories" /></a>&nbsp;
+  <a href="https://github.com/ghost-1705?tab=repositories"><img src="https://img.shields.io/badge/REPOS-6_PUBLIC-14141b?style=flat-square&logo=github&logoColor=white" alt="Repositories" /></a>&nbsp;
   <a href="mailto:aswin.cp.sec@proton.me"><img src="https://img.shields.io/badge/PROTON-ENCRYPTED_EMAIL-e11d2e?style=flat-square&logo=protonmail&logoColor=white" alt="Email Proton" /></a>&nbsp;
   <a href="mailto:aswincp1705@gmail.com"><img src="https://img.shields.io/badge/GMAIL-DIRECT-14141b?style=flat-square&logo=gmail&logoColor=white" alt="Gmail" /></a>
 </p>
